@@ -8,11 +8,15 @@
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
 * [ ] **p0** make pull-request, get reviewed
-    
+
+***
+
 * [ ] **p1** doc inline for users
 * [ ] **p1** doc how to add OAuth Application for GitHub for new sites
 * [ ] **p1** get feedback
     
+***
+
 * [ ] **p2** sync comments
 * [ ] **p2** sync Issue status / tags (e.g. Issue Closed)
 
