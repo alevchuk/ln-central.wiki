@@ -24,16 +24,16 @@
 
 # Examples
 
-I am opening an issue on Github for this.
+> I am opening an issue on Github for this.
 http://neurostars.org/p/3426/
 
-I recommend opening an issue on there github page
+> I recommend opening an issue on there github page
 https://www.biostars.org/p/139127/
 
-You could consider opening this as an issue on their GitHub. Sorry I can't address the error itself
+> You could consider opening this as an issue on their GitHub. Sorry I can't address the error itself
 https://www.biostars.org/p/154590/
 
 ## Existing Issue
 
-Yeah there was a github issue regarding this. But its safe to ignore them.
+> Yeah there was a github issue regarding this. But its safe to ignore them.
 https://www.biostars.org/p/181467/#181499
