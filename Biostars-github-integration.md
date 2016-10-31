@@ -1,5 +1,6 @@
 # TODO
 
+* [X] **p0** "open github issue" button
 * [ ] **p0** Form to ask for GH repo
 * [ ] **p0** create issue
 * [ ] **p0** schema
