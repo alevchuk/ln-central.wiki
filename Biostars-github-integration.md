@@ -23,7 +23,7 @@
 
 
 
-# Examples
+# Examples where this feature could be useful
 
 > I am opening an issue on Github for this.
 http://neurostars.org/p/3426/
