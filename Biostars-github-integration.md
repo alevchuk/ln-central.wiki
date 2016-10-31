@@ -1,0 +1,35 @@
+# TODO
+
+* [ ] **p0** Form to ask for GH repo
+* [ ] **p0** create issue
+* [ ] **p0** schema
+* [ ] **p0** view issue, for posts that are already connected
+* [ ] **p0** proper OAuth
+* [ ] **p0** updates on Biostars to update github
+* [ ] **p0** updates on github to update Biostars
+* [ ] **p0** make pull-request, get reviewed
+    
+* [ ] **p1** doc inline for users
+* [ ] **p1** doc how to add OAuth Application for GitHub for new sites
+* [ ] **p1** get feedback
+    
+* [ ] **p2** sync comments
+* [ ] **p2** sync Issue status / tags (e.g. Issue Closed)
+
+
+
+# Examples
+
+I am opening an issue on Github for this.
+http://neurostars.org/p/3426/
+
+I recommend opening an issue on there github page
+https://www.biostars.org/p/139127/
+
+You could consider opening this as an issue on their GitHub. Sorry I can't address the error itself
+https://www.biostars.org/p/154590/
+
+## Existing Issue
+
+Yeah there was a github issue regarding this. But its safe to ignore them.
+https://www.biostars.org/p/181467/#181499
