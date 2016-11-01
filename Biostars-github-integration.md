@@ -1,7 +1,7 @@
 # TODO
 
 * [X] **p0** "open github issue" button
-* [ ] **p0** Form to ask for GH repo
+* [X] **p0** Form to ask for GH repo
 * [ ] **p0** create issue
 * [ ] **p0** schema
 * [ ] **p0** view issue, for posts that are already connected
