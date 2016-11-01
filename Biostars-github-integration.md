@@ -14,6 +14,7 @@
 
 * [ ] **p1** doc inline for users
 * [ ] **p1** doc how to add OAuth Application for GitHub for new sites
+* [ ] **p1** Allow moderators to open GitHub issues
 * [ ] **p1** get feedback
     
 ***
