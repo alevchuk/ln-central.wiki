@@ -4,7 +4,7 @@
 * [X] **p0** Form to ask for GH repo
 * [X] **p0** create issue
 * [X] **p0** schema
-* [ ] **p0** view issue, for posts that are already connected
+* [X] **p0** view issue, for posts that are already connected
 * [ ] **p0** proper OAuth
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
