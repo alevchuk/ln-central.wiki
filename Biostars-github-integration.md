@@ -7,7 +7,7 @@
 * [X] **p0** view issue, for posts that are already connected
 * [ ] **p0** proper OAuth
  * [ ] Check an authorization
- * [ ] Redirect users to request GitHub access
+ * [X] Redirect users to request GitHub access
  * [ ] GitHub redirects back to your site
  * [ ] Use the access token to access the API
 * [ ] **p0** updates on Biostars to update github
