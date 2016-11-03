@@ -8,7 +8,7 @@
 * [ ] **p0** proper OAuth
  * [ ] Check an authorization
  * [X] Redirect users to request GitHub access
- * [ ] GitHub redirects back to your site
+ * [X] GitHub redirects back to your site
  * [ ] Use the access token to access the API
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
