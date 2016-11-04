@@ -9,6 +9,7 @@
  * [ ] Check an authorization
  * [X] Redirect users to request GitHub access
  * [X] GitHub redirects back to your site
+ * [ ] Exchange code for access token
  * [ ] Use the access token to access the API
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
