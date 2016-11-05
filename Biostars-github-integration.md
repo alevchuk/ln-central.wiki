@@ -11,6 +11,7 @@
  * [X] GitHub redirects back to your site
  * [X] Exchange code for access token
  * [X] Use the access token to access the API
+* [ ] **p0** display footer (original author name and link back to Q&A website)
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
 * [ ] **p0** Configurable GitHub app (client_id and secret) and URI for callback
