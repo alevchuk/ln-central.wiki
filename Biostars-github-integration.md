@@ -5,12 +5,12 @@
 * [X] **p0** create issue
 * [X] **p0** schema
 * [X] **p0** view issue, for posts that are already connected
-* [ ] **p0** proper OAuth
- * [ ] Check an authorization
+* [X] **p0** proper OAuth
+ * [X] Check an authorization
  * [X] Redirect users to request GitHub access
  * [X] GitHub redirects back to your site
  * [X] Exchange code for access token
- * [ ] Use the access token to access the API
+ * [X] Use the access token to access the API
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
 * [ ] **p0** Configurable GitHub app (client_id and secret) and URI for callback
@@ -28,6 +28,7 @@
 
 * [ ] **p2** sync comments
 * [ ] **p2** sync Issue status / tags (e.g. Issue Closed)
+* [ ] **p2** display GitHub avatar and name before opening a new Issue
 
 
 
