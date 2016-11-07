@@ -20,10 +20,10 @@
 
 ***
 
+* [ ] **p1** tag all Q&A posts with 'github-issue'
 * [ ] **p1** doc inline for users
 * [ ] **p1** doc how to add OAuth Application for GitHub for new sites
 * [ ] **p1** Allow moderators to open GitHub issues
-* [ ] **p1** Make it work with two-factor https://developer.github.com/v3/auth/#working-with-two-factor-authentication
 * [ ] **p1** get feedback
     
 ***
@@ -31,6 +31,7 @@
 * [ ] **p2** sync comments
 * [ ] **p2** sync Issue status / tags (e.g. Issue Closed)
 * [ ] **p2** display GitHub avatar and name before opening a new Issue
+* [ ] **p2** Make it work with two-factor https://developer.github.com/v3/auth/#working-with-two-factor-authentication
 
 
 
