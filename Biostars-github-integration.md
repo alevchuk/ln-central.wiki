@@ -16,6 +16,7 @@
 * push to my branch (spell check + TODOs)
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
+* push to my branch (spell check + TODOs)
 * [ ] **p0** make pull-request, get reviewed
 
 ***
