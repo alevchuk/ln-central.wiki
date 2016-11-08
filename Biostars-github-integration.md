@@ -12,7 +12,7 @@
  * [X] Exchange code for access token
  * [X] Use the access token to access the API
 * [X] **p0** display footer (original author name and link back to Q&A website)
-* [ ] **p0** Configurable GitHub app (client_id and secret) and URI for callback
+* [X] **p0** Configurable GitHub app (client_id and secret) and URI for callback
 * push to my branch (spell check + TODOs)
 * [ ] **p0** updates on Biostars to update github
 * [ ] **p0** updates on github to update Biostars
